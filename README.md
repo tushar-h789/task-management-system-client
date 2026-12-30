@@ -1,8 +1,10 @@
 # Team Tasks
 
+[Live demo](https://task-management-system-client-ashy.vercel.app)
+
 Internal workspace for a small team to plan, assign, track, review, and finish work. There is no real login. You pick a demo teammate and the app treats that person as the one doing the action. Tasks, comments, reviews, activity, and notifications stay in the browser (`localStorage` key `tms-demo-v1`). The team roster is fixed demo data and cannot be edited.
 
-## What you can do
+## Features
 
 | Area         | What it is for                                                                                                                          |
 | ------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -113,11 +115,38 @@ The seeded demo also includes a deadline notice. Later actions do not create new
 
 The first visit loads the Northstar demo team and sample tasks. After that, changes are saved in the browser. **Restore demo data** in Settings replaces tasks, notifications, activity, the selected person, and preferences with the original sample. It asks for confirmation first.
 
-## Run it
+## Tech Stack
+
+Next.js · React · TypeScript · Tailwind CSS · shadcn/ui
+
+## Getting Started
 
 ```bash
+git clone https://github.com/tushar-h789/task-management-system-client.git
+cd task-management-system-client
 npm install
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
+
+```bash
+npm run build   # Create a production build
+npm start       # Start the production server
+npm run lint    # Run ESLint
+```
+
+## Project Structure
+
+```text
+task-management-system-client/
+├── public/   # Static assets
+└── src/      # Application source code
+    ├── app/
+    ├── components/
+    ├── data/
+    ├── hooks/
+    ├── layouts/
+    ├── lib/
+    └── types/
+```
